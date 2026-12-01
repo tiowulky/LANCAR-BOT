@@ -1,7 +1,5 @@
-ihsg-telegram-scanner/
-├── .github/
-│   └── workflows/
-│       └── scanner.yml
-├── README.md
-├── requirements.txt
-└── scanner.py
+yfinance
+pandas
+numpy
+requests
+pytz
